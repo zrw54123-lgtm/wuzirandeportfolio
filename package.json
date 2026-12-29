@@ -1,0 +1,24 @@
+{
+  "name": "millennium-eve-1999-room",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "千禧前夜 — 一间可以走进去的 1999 年客厅。Three.js 真实 3D、可扩展作品集、擦雾与本地内容管理。",
+  "scripts": {
+    "start": "node server.mjs",
+    "serve": "node server.mjs",
+    "test:backend-api": "node scripts/test_backend_api.mjs",
+    "test:backend-ui": "node scripts/test_backend_ui.mjs",
+    "test:features": "node scripts/test_new_features.mjs",
+    "test:assets-api": "node scripts/test_assets_api.mjs",
+    "test:gate": "node scripts/test_sound_gate.mjs",
+    "test:site": "node scripts/test_site.mjs",
+    "test:mobile": "node scripts/test_mobile.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
